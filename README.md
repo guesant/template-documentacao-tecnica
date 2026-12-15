@@ -24,7 +24,7 @@ pip install -r requirements.txt
 mkdocs serve
 ```
 
-Abra http://127.0.0.1:8000/ para visualizar o resultado.
+Abra [o site local](http://127.0.0.1:8000/) para visualizar o resultado.
 
 ## O que você quer fazer?
 
