@@ -87,6 +87,16 @@ Antes de considerar uma tarefa de documentação terminada, rode os quality
 gates (ver abaixo) e corrija tudo que falhar. Não proponha uma mudança em
 documentação sem ter rodado pelo menos o checker de tipografia.
 
+## Arquitetura de conteúdo
+
+Aplique a [metodologia](docs/contribuindo/aplicar-metodologia.md).
+O README é uma página de entrada concisa, com proposta de valor,
+primeiro resultado e navegação por intenção. Preserve requisitos e
+alertas indispensáveis. Delegue detalhes a páginas especializadas e
+mantenha uma fonte canônica para cada informação. Use links descritivos,
+exemplos verificáveis e a estrutura Diátaxis. Consulte o
+[guia de README](docs/contribuindo/readme.md) antes de alterar a entrada.
+
 ## Como rodar as verificações
 
 Prefira rodar ferramentas Node dentro de um container, para não instalar
