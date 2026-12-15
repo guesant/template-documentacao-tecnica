@@ -44,6 +44,13 @@ nav:
       - Voz e tom: contribuindo/voz-e-tom.md
       - Convenções de escrita: contribuindo/convencoes-de-escrita.md
       - Como escrever documentação: contribuindo/como-escrever-documentacao.md
+      - Metodologia:
+          - README como página de entrada: contribuindo/readme.md
+          - Arquitetura da informação: contribuindo/arquitetura-da-informacao.md
+          - Redação e design: contribuindo/redacao-e-design.md
+          - Engenharia da documentação: contribuindo/engenharia-da-documentacao.md
+          - Como aplicar: contribuindo/aplicar-metodologia.md
+          - Bibliografia temática: contribuindo/bibliografia.md
       - Quality gates: contribuindo/qualidade.md
       - Referências: contribuindo/referencias.md
 
