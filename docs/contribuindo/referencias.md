@@ -151,6 +151,12 @@ Disponível em
 Encontrou uma regra sem citação, ou uma citação que não reflete bem a fonte?
 Abra uma issue ou PR. Ver [`CONTRIBUTING.md`](https://github.com/guesant/template-documentacao-tecnica/blob/main/CONTRIBUTING.md).
 
+## Bibliografia complementar
+
+A [bibliografia temática](bibliografia.md) reúne livros e guias de README,
+arquitetura da informação, experiência do usuário, redação e engenharia
+documental que fundamentam a metodologia de navegação por intenção.
+
 ## Continue por aqui
 
 - [Voltar a Contribuindo](index.md).

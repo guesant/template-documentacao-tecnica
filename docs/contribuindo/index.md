@@ -62,6 +62,17 @@ flowchart TD
   automaticamente (lint, ortografia, tipografia).
 - [Referências](referencias.md): bibliografia completa desta seção.
 
+## Escolha pelo que você quer fazer
+
+| Intenção | Destino |
+| --- | --- |
+| Criar um README conciso | [README como página de entrada](readme.md) |
+| Melhorar a navegação | [Arquitetura da informação](arquitetura-da-informacao.md) |
+| Melhorar a legibilidade | [Redação e design](redacao-e-design.md) |
+| Reduzir duplicação | [Engenharia da documentação](engenharia-da-documentacao.md) |
+| Reorganizar um repositório | [Como aplicar a metodologia](aplicar-metodologia.md) |
+| Estudar livros e guias | [Bibliografia temática](bibliografia.md) |
+
 ## Continue por aqui
 
 - Comece por [Por que a documentação é organizada em quatro tipos](diataxis.md).
