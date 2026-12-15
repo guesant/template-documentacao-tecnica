@@ -26,6 +26,16 @@ flowchart TD
     click F1 "contribuindo/" "Ir para a aba Contribuindo"
 ```
 
+## Escolha seu próximo passo
+
+| Quero | Destino |
+| --- | --- |
+| Rodar o site localmente | [Tutorial](documentacao/tutoriais/index.md) |
+| Publicar o site | [GitHub Pages](documentacao/guias-como-fazer/publicar-no-github-pages.md) |
+| Validar alterações | [Quality gates](documentacao/guias-como-fazer/rodar-quality-gates-localmente.md) |
+| Criar um README | [Guia de README](contribuindo/readme.md) |
+| Reorganizar minha documentação | [Aplicar a metodologia](contribuindo/aplicar-metodologia.md) |
+
 ## Como a documentação está organizada
 
 O [Diátaxis](contribuindo/diataxis.md) divide a documentação em quatro
