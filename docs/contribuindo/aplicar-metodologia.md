@@ -41,6 +41,66 @@ sem resultado, links quebrados e dúvidas recorrentes. Compare antes e
 depois com tarefas equivalentes. Não use contagem de palavras como única
 métrica. Teste também navegação por teclado e leitura em tela pequena.
 
+## Estudo de caso: reorganize um README
+
+Considere o Atlas, projeto fictício de organização de arquivos. Seu README
+original apresenta histórico, dependências, instalação para várias
+plataformas, todos os parâmetros, arquitetura e contribuição em ordem
+cronológica. Um visitante precisa ler grande parte do conteúdo para
+encontrar o primeiro comando.
+
+### Inventário e destinos
+
+| Conteúdo original | Destino canônico | O que preservar na entrada |
+| --- | --- | --- |
+| Problema resolvido | README | Proposta de valor verificável |
+| Instalações por plataforma | Guia de instalação | Caminho representativo e requisitos |
+| Primeiro uso | Tutorial | Exemplo com resultado esperado |
+| Opções de linha de comando | Referência | Link para consultar opções |
+| Decisões de implementação | Explicação | Link para arquitetura |
+| Fluxo de colaboração | Contributing | Link para contribuir |
+| Versões e compatibilidade | Releases | Link e restrições essenciais |
+
+### Reescreva pela intenção
+
+Antes, o visitante escolhe entre nomes de módulos. Depois, escolhe entre
+instalar, experimentar, aprender, consultar ou contribuir. Essa mudança
+aplica [arquitetura da informação](arquitetura-da-informacao.md) e
+[Progressive Disclosure](readme.md).
+
+```mermaid
+flowchart LR
+    A[Entrada do Atlas] --> B[Primeiro resultado]
+    A --> C[Instalação]
+    A --> D[Referência]
+    A --> E[Arquitetura]
+    A --> F[Colaboração]
+    B --> C
+    C --> D
+```
+
+O exemplo da entrada precisa indicar um requisito, um comando e o
+resultado observável. Como o Atlas é fictício, não publique seus
+comandos como instruções reais.
+
+### Teste comparativo
+
+Use as mesmas tarefas antes e depois da reorganização, sem indicar os
+caminhos corretos ao participante. Registre o contexto, o resultado
+e as dificuldades. Não faça afirmações de melhoria sem observação.
+
+| Tarefa | Critério de sucesso |
+| --- | --- |
+| Identificar o valor | Explicar problema e benefício com as próprias palavras |
+| Instalar | Localizar requisitos e seguir o procedimento correto |
+| Experimentar | Obter o resultado previsto |
+| Consultar uma opção | Localizar sua definição e restrições |
+| Contribuir | Encontrar o fluxo de colaboração |
+
+Registre tempo, conclusão, erros de navegação e solicitações de ajuda.
+Compare a proporção de tarefas concluídas e o tempo até o primeiro
+resultado entre condições equivalentes. Não ignore desistências.
+
 ## Continue por aqui
 
 - [Arquitetura da informação](arquitetura-da-informacao.md)
